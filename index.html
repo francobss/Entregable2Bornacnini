@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Libros</title>
+</head>
+<body>
+    <form action="" id="formBook">
+        <div>
+            <label for="">Nombre del libro</label>
+            <input type="text" name="nameBook" id="nameBook">
+        </div>
+        <div>
+            <label for="">Estado del libro</label>
+            <input list="state-Book" id="stateBook" name="stateBook" />
+
+            <datalist id="state-Book">
+                <option value="Pendiente"></option>
+                <option value="En progreso"></option>
+                <option value="Leido"></option>
+            </datalist>
+        </div>
+        <button type="submit">agregar a listado</button>
+    </form>
+
+    <div id="statePending">
+        <h3>Pendiente</h3>
+    </div>
+
+    <div id="stateInprogress">
+        <h3>En progreso</h3>
+    </div>
+
+    <div id="stateRead">
+        <h3>Leidos</h3>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
